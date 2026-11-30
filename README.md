@@ -15,8 +15,5 @@ Tools: Python, C, JavaScript, React, Node.js, Firebase, Vite, CSS, Git
 
 Currently studying CSF and planning a zero-knowledge, client-side encrypted storage project.
 
-<p align="center">
-  <img src="./contribution-city.svg" alt="Isometric city showing the last seven days of GitHub contributions" width="100%">
-</p>
 
 [Now](now.md) · [Projects](projects.md) · [Lab](lab/) · [Docs](docs/)
