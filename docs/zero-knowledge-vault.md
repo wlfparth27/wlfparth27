@@ -1,27 +1,26 @@
-# Zero-Knowledge Client-Side Encrypted Vault
+# Avaran — Zero-Knowledge Vault Prototype
 
-Status: planned
+Status: presentation prototype complete; production architecture and security hardening are not complete.
 
-A privacy-first web architecture where encryption and decryption happen in the browser before data is sent anywhere. The backend is intended to act as a blind storage layer for opaque ciphertext.
+[Avaran repository](https://github.com/wlfparth27/avaran) (private)
 
-## Security boundary
+Avaran explores a zero-knowledge file-vault model in which files and identifying metadata are encrypted on the client before they reach storage. I led the cryptography work on the project.
 
-The frontend handles file selection and encrypted data flows. The cryptographic engine handles key derivation and encryption. The backend stores and serves encrypted byte streams without receiving keys or plaintext.
+## Implemented in the prototype
 
-## Planned stack
+- Browser-side file encryption and decryption using the Web Crypto API.
+- PBKDF2-HMAC-SHA256 with 600,000 iterations for demo key derivation, and AES-256-GCM for authenticated encryption.
+- A fresh 16-byte salt and 12-byte IV per encrypted object.
+- Filename and MIME type inside the encrypted payload.
+- Authentication failure for an incorrect passphrase or modified ciphertext.
+- Local semantic search in a browser Web Worker over six built-in sample records using MiniLM embeddings.
 
-- React frontend
-- Python backend
-- Web Crypto API
-- PBKDF2 or Argon2 for key derivation
-- AES-GCM for symmetric encryption
-- C compiled to WebAssembly for a custom cipher
+## Explicit limits
 
-## Planned phases
+The storage bucket is simulated in browser memory; there is no server, S3 integration, or network upload. Objects disappear on refresh. The encryption demo is one-shot, limited to 25 MB, and does not yet support importing a downloaded object back into the UI.
 
-1. Crypto foundation
-2. Blind storage API
-3. Frontend integration
-4. WebAssembly integration
+PBKDF2 is used for the browser demo, not as a final production KDF. Argon2id remains to be evaluated with a vetted implementation. Semantic search uses sample data only; the index is not persisted or encrypted, and the model/runtime supply chain has not been independently audited.
 
-Nothing here is implemented yet. This is the starting point for the project.
+This is a completed presentation prototype, not an audited or production-ready vault. Do not use it to store sensitive files.
+
+See the [live vault demo guide](https://github.com/wlfparth27/avaran/blob/main/docs/demo/README.md) and [semantic-search demo notes](https://github.com/wlfparth27/avaran/blob/main/docs/demo/SEMANTIC_SEARCH.md) for the implementation details.
