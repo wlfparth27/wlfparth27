@@ -2,18 +2,15 @@
   <img src="./assets/parth-header.png" alt="Parth Bhatt — web, systems, security" width="100%">
 </p>
 
-I'm Parth, a CSF student building web products, small systems, and cybersecurity projects.
-Most of my work sits between frontend, backend, and security-focused problem-solving.
-I use code for things I actually want to test, ship, or break.
-I tend to build first and explain later.
+I'm Parth, a CSF student building web products, small systems, and security-focused prototypes.
+I work across frontend, backend, and applied cryptography; I prefer things that can be run and tested over claims.
 
-Tools: Python, C, JavaScript, React, Node.js, Firebase, Vite, CSS, Git
+Tools: Python, C, JavaScript, TypeScript, React, Node.js, Firebase, Vite, Tailwind CSS, Git
 
-[Vacio.](https://github.com/wlfparth27/vacio) — the site for our independent digital studio, built with React and Vite.
-[Form Force](https://github.com/wlfparth27/form-force) — an experimental interactive site exploring motion, form, and structure.
-[Mitti & Bean](https://github.com/wlfparth27/mitti-and-bean) — a web project I built for Mitti & Bean.
+[Avaran (private)](https://github.com/wlfparth27/avaran) — a completed client-side vault prototype; I led the cryptography work. It demonstrates file encryption and local semantic search, with simulated storage.
+[Vacio.](https://github.com/wlfparth27/vacio) — the website for our independent digital studio.
+[Mitti & Bean](https://github.com/wlfparth27/mitti-and-bean) — a café site with menus, reservations, and venue pages.
 
-Currently studying CSF and planning a zero-knowledge, client-side encrypted storage project.
-
+Currently studying CSF and deepening my work in cryptography, browser security, and systems.
 
 [Now](now.md) · [Projects](projects.md) · [Lab](lab/) · [Docs](docs/)
