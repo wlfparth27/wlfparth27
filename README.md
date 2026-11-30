@@ -51,7 +51,7 @@ I work across frontend, backend, and applied cryptography; I prefer things that 
   <sub>AI TOOLS</sub><br><br>
   <img src="https://cdn.simpleicons.org/google" height="34" alt="Google Gemini">
   <img src="./assets/icons/chatgpt.svg" height="34" alt="OpenAI ChatGPT">
-  <img src="https://cdn.simpleicons.org/anthropic" height="34" alt="Anthropic Claude">
+  <img src="./assets/icons/claude.svg" height="34" alt="Anthropic Claude">
   <img src="https://cdn.simpleicons.org/perplexity" height="34" alt="Perplexity">
   <img src="./assets/icons/grok.svg" height="34" alt="xAI Grok">
 </p>
