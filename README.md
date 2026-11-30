@@ -26,7 +26,7 @@ I work across frontend, backend, and applied cryptography; I prefer things that 
   <sub>SYSTEMS & SECURITY</sub><br><br>
   <img src="https://cdn.simpleicons.org/kalilinux" height="34" alt="Kali Linux">
   <img src="https://cdn.simpleicons.org/linux" height="34" alt="Linux">
-  <img src="https://cdn.simpleicons.org/windows" height="34" alt="Windows">
+  <img src="./assets/icons/windows.svg" height="34" alt="Windows">
   <img src="https://cdn.simpleicons.org/cisco" height="34" alt="Cisco">
   <img src="https://cdn.simpleicons.org/wireshark" height="34" alt="Wireshark">
   <img src="https://cdn.simpleicons.org/metasploit" height="34" alt="Metasploit">
@@ -50,10 +50,10 @@ I work across frontend, backend, and applied cryptography; I prefer things that 
 <p align="center">
   <sub>AI TOOLS</sub><br><br>
   <img src="https://cdn.simpleicons.org/google" height="34" alt="Google Gemini">
-  <img src="https://cdn.simpleicons.org/openai" height="34" alt="OpenAI ChatGPT">
+  <img src="./assets/icons/chatgpt.svg" height="34" alt="OpenAI ChatGPT">
   <img src="https://cdn.simpleicons.org/anthropic" height="34" alt="Anthropic Claude">
   <img src="https://cdn.simpleicons.org/perplexity" height="34" alt="Perplexity">
-  <img src="https://cdn.simpleicons.org/xai" height="34" alt="xAI Grok">
+  <img src="./assets/icons/grok.svg" height="34" alt="xAI Grok">
 </p>
 <p align="center"><sub>Gemini · ChatGPT · Claude · Perplexity · Grok</sub></p>
 
