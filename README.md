@@ -14,3 +14,7 @@ Tools: Python, C, JavaScript, TypeScript, React, Node.js, Firebase, Vite, Tailwi
 Currently studying CSF and deepening my work in cryptography, browser security, and systems.
 
 [Now](now.md) · [Projects](projects.md) · [Lab](lab/) · [Docs](docs/)
+
+<p align="center">
+  <img src="./assets/parth-footer.svg" alt="Parth Bhatt — dragon-themed profile footer" width="100%">
+</p>
