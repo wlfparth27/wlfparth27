@@ -1,4 +1,6 @@
-import { writeFileSync } from "node:fs";
+const { writeFileSync } = require("node:fs");
+
+async function main() {
 
 const token = process.env.PAT_TOKEN || process.env.GITHUB_TOKEN;
 const username = process.env.GITHUB_USERNAME;
@@ -188,3 +190,10 @@ svg += `
 
 writeFileSync("contribution-city.svg", svg, "utf8");
 console.log("Generated contribution-city.svg for " + username + " (" + weekTotal + " contributions in the last seven days).");
+
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});
