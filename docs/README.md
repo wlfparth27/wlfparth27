@@ -1,5 +1,5 @@
 # Docs
 
-Longer technical notes and project planning live here.
+Longer technical notes and project context live here.
 
-- [Zero-Knowledge Vault](zero-knowledge-vault.md) — the initial brief for the CSF project.
+- [Avaran — Zero-Knowledge Vault Prototype](zero-knowledge-vault.md) — implemented demo flows, cryptography choices, and the boundaries that remain before production.
