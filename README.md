@@ -36,6 +36,18 @@ I work across frontend, backend, and applied cryptography; I prefer things that 
 <p align="center"><sub>Kali · Linux · Windows · Cisco networking · Wireshark · Metasploit · MSFVenom · Git · GitHub · Vercel</sub></p>
 
 <p align="center">
+  <sub>BUILD & DEPLOY</sub><br><br>
+  <img src="https://cdn.simpleicons.org/google" height="30" alt="Google AI Studio">
+  <img src="https://cdn.simpleicons.org/vercel" height="30" alt="Vercel">
+  <img src="https://cdn.simpleicons.org/formspree" height="30" alt="Formspree">
+  <img src="https://cdn.simpleicons.org/githubactions" height="30" alt="GitHub Actions">
+  <img src="https://cdn.simpleicons.org/npm" height="30" alt="npm">
+  <img src="https://cdn.simpleicons.org/bun" height="30" alt="Bun">
+</p>
+<p align="center"><sub>Google AI Studio · Vercel · Formspree · GitHub Actions · npm · Bun</sub></p>
+
+
+<p align="center">
   <sub>AI TOOLS</sub><br><br>
   <img src="https://cdn.simpleicons.org/google" height="34" alt="Google Gemini">
   <img src="https://cdn.simpleicons.org/openai" height="34" alt="OpenAI ChatGPT">
