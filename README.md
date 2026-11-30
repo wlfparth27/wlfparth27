@@ -16,5 +16,5 @@ Currently studying CSF and deepening my work in cryptography, browser security, 
 [Now](now.md) · [Projects](projects.md) · [Lab](lab/) · [Docs](docs/)
 
 <p align="center">
-  <img src="./assets/parth-footer.svg" alt="Parth Bhatt — dragon-themed profile footer" width="100%">
+  <img src="./assets/profile-footer-minimal.svg" alt="Minimal midnight-blue profile footer" width="100%">
 </p>
