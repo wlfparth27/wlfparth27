@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/parth-header.svg" alt="Parth Bhatt — web, systems, security" width="100%">
+  <img src="./assets/parth-header.jpg" alt="Parth Bhatt — web, systems, security" width="100%">
 </p>
 
 I'm Parth, a CSF student building web products, small systems, and cybersecurity projects.
