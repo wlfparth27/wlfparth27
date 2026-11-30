@@ -143,7 +143,7 @@
       <path d="M878 190 870 177 886 183 894 172 898 190 908 183 909 199"
         fill="url(#gold)" stroke="#fff0bd" stroke-width="1.2"/>
       <path d="M954 196 947 183 962 190 970 179 975 199 985 194 984 210"
-        fill="url(gold)" stroke="#fff0bd" stroke-width="1.2"/>
+        fill="url(#gold)" stroke="#fff0bd" stroke-width="1.2"/>
     </g>
 
     <!-- Name with restrained blue/gold light -->
