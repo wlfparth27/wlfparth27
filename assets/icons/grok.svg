@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="t">
+  <title id="t">Grok</title>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 8 39 40M39 8 9 40" stroke="#E9EEF7" stroke-width="5.2"/>
+    <path d="M8 24c0-8.8 7.2-16 16-16M40 24c0 8.8-7.2 16-16 16" stroke="#78B9FF" stroke-width="2.1"/>
+    <path d="M24 8 39 8 39 23" stroke="#D6B36B" stroke-width="1.8"/>
+  </g>
+</svg>
